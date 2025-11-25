@@ -1,0 +1,5 @@
+langgraph==1.0.3
+langchain-openai==1.0.3
+langchain-anthropic==1.0.3
+python-dotenv
+langchain==1.0.8
